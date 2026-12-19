@@ -15,7 +15,7 @@ Hi, I'm Mahimai. I build ShipVoice, and I research voice agents in the open.
 
 Everything you plug in is open source and MIT:
 
-- **[shipvoice-plugins](https://github.com/shipvoicekit/shipvoice-plugins)**: 41 plugins: 35 speech, LLM and realtime providers, 3 memory, 2 knowledge and 1 noise cancellation. Each one is its own package, going up on PyPI now.
+- **[shipvoice-plugins](https://github.com/shipvoicekit/shipvoice-plugins)**: 41 plugins on PyPI: 35 speech, LLM and realtime providers in one package over LiveKit's own plugins (`pip install "shipvoice-plugins-providers[deepgram]"`), and 3 memory, 2 knowledge and 1 noise cancellation package of their own.
 - **[shipvoice-sdk](https://pypi.org/project/shipvoice-sdk/)**: the contract a plugin fits, a fake host to test it on, and `check` and `new`.
 - **[@shipvoice/sdk-ui](https://www.npmjs.com/package/@shipvoice/sdk-ui)**: the npm package an integration draws its own console page with.
 - **[livekit-any-sfu](https://github.com/shipvoicekit/livekit-any-sfu)**: run a LiveKit agent on another SFU, such as Cloudflare Realtime.
