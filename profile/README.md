@@ -1,6 +1,13 @@
-# ShipVoice
+<h1 align="center">ShipVoice</h1>
 
-The harness for voice AI agencies, built on LiveKit Agents.
+<h3 align="center">The harness for voice AI agencies, built on LiveKit Agents.</h3>
+
+<p align="center">
+  <a href="https://github.com/shipvoicekit/shipvoice-plugins"><img src="https://img.shields.io/badge/plugins-41-79c0ff?style=flat-square&labelColor=0d1117" alt="41 plugins"></a>
+  <a href="https://pypi.org/project/shipvoice-sdk/"><img src="https://img.shields.io/pypi/v/shipvoice-sdk?style=flat-square&labelColor=0d1117&color=d2a8ff&label=shipvoice-sdk" alt="shipvoice-sdk on PyPI"></a>
+  <a href="https://www.npmjs.com/package/@shipvoice/sdk-ui"><img src="https://img.shields.io/npm/v/@shipvoice/sdk-ui?style=flat-square&labelColor=0d1117&color=7ee787&label=%40shipvoice%2Fsdk-ui" alt="@shipvoice/sdk-ui on npm"></a>
+  <a href="https://github.com/shipvoicekit/shipvoice-plugins/blob/main/LICENSE"><img src="https://img.shields.io/badge/open%20parts-MIT-f2cc60?style=flat-square&labelColor=0d1117" alt="MIT"></a>
+</p>
 
 Hi, I'm Mahimai. I build ShipVoice, and I research voice agents in the open.
 
@@ -10,6 +17,7 @@ Everything you plug in is open source and MIT:
 
 - **[shipvoice-plugins](https://github.com/shipvoicekit/shipvoice-plugins)**: 41 plugins: 35 speech, LLM and realtime providers, 3 memory, 2 knowledge and 1 noise cancellation. Each one is its own package, going up on PyPI now.
 - **[shipvoice-sdk](https://pypi.org/project/shipvoice-sdk/)**: the contract a plugin fits, a fake host to test it on, and `check` and `new`.
+- **[@shipvoice/sdk-ui](https://www.npmjs.com/package/@shipvoice/sdk-ui)**: the npm package an integration draws its own console page with.
 - **[livekit-any-sfu](https://github.com/shipvoicekit/livekit-any-sfu)**: run a LiveKit agent on another SFU, such as Cloudflare Realtime.
 - **More voice AI tools** from my lab under [mahimailabs](https://github.com/mahimailabs): latency and cold-start benchmarks, voice pricing data, SIPREC for LiveKit and more.
 
