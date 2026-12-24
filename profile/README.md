@@ -1,53 +1,55 @@
-<h1 align="center">ShipVoice</h1>
-
-<h3 align="center">The harness for voice AI agencies, built on LiveKit Agents.</h3>
-
 <p align="center">
-  <a href="https://github.com/shipvoicekit/shipvoice-plugins"><img src="https://img.shields.io/badge/plugins-41-79c0ff?style=flat-square&labelColor=0d1117" alt="41 plugins"></a>
-  <a href="https://pypi.org/project/shipvoice-sdk/"><img src="https://img.shields.io/pypi/v/shipvoice-sdk?style=flat-square&labelColor=0d1117&color=d2a8ff&label=shipvoice-sdk" alt="shipvoice-sdk on PyPI"></a>
-  <a href="https://www.npmjs.com/package/@shipvoice/sdk-ui"><img src="https://img.shields.io/npm/v/@shipvoice/sdk-ui?style=flat-square&labelColor=0d1117&color=7ee787&label=%40shipvoice%2Fsdk-ui" alt="@shipvoice/sdk-ui on npm"></a>
-  <a href="https://github.com/shipvoicekit/shipvoice-plugins/blob/main/LICENSE"><img src="https://img.shields.io/badge/open%20parts-MIT-f2cc60?style=flat-square&labelColor=0d1117" alt="MIT"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shipvoicekit/shipvoice/main/docs/assets/lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/shipvoicekit/shipvoice/main/docs/assets/lockup-light.svg" alt="ShipVoice" width="360">
+  </picture>
 </p>
 
-Hi, I'm Mahimai. I build ShipVoice, and I research voice agents in the open.
+<h3 align="center">The hard parts of voice agents. Solved, and free.</h3>
 
-## What is open
+<p align="center">
+  <a href="https://pypi.org/project/shipvoice/"><img src="https://img.shields.io/pypi/v/shipvoice?style=flat-square&labelColor=0d1117&color=79c0ff&label=shipvoice" alt="shipvoice on PyPI"></a>
+  <a href="https://github.com/shipvoicekit/shipvoice/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-f2cc60?style=flat-square&labelColor=0d1117" alt="MIT license"></a>
+</p>
 
-Everything you plug in is open source and MIT:
+Hi, I'm Mahimai. Every team building a voice agent rebuilds the same pieces around the model. I build
+them once, in the open, so you can skip to the part that's yours.
 
-- **[shipvoice-plugins](https://github.com/shipvoicekit/shipvoice-plugins)**: 41 plugins: 35 speech, LLM and realtime providers, 3 memory, 2 knowledge and 1 noise cancellation. Each one is its own package, going up on PyPI now.
-- **[shipvoice-sdk](https://pypi.org/project/shipvoice-sdk/)**: the contract a plugin fits, a fake host to test it on, and `check` and `new`.
-- **[@shipvoice/sdk-ui](https://www.npmjs.com/package/@shipvoice/sdk-ui)**: the npm package an integration draws its own console page with.
-- **[livekit-any-sfu](https://github.com/shipvoicekit/livekit-any-sfu)**: run a LiveKit agent on another SFU, such as Cloudflare Realtime.
-- **More voice AI tools** from my lab under [mahimailabs](https://github.com/mahimailabs): latency and cold-start benchmarks, voice pricing data, SIPREC for LiveKit and more.
+**[shipvoice](https://github.com/shipvoicekit/shipvoice)** is one Python package for
+[LiveKit](https://docs.livekit.io/agents/) voice agents. Keep your agent and add only the part you need:
 
-```python
-from shipvoice_plugins.providers import deepgram
-from shipvoice_plugins.memory import mem0
+```sh
+pip install "shipvoice[mem0]"
 ```
 
-## What is paid
+| Your agent needs to | Use |
+| --- | --- |
+| Hear the caller, not the TV | [Voice isolation](https://github.com/shipvoicekit/shipvoice#voice-isolation) |
+| Talk differently to each caller | [Registers](https://docs.shipvoice.dev/registers) |
+| Run on Cloudflare or Daily | [Any SFU](https://github.com/shipvoicekit/shipvoice#any-sfu) |
+| Remember callers between calls | [Mem0](https://docs.shipvoice.dev/memory/mem0), [Zep](https://docs.shipvoice.dev/memory/zep) |
+| Answer from your documents | [Notion](https://docs.shipvoice.dev/knowledge/notion), [Google Drive](https://docs.shipvoice.dev/knowledge/google-drive) |
+| Book, text, email, update a CRM | [Plugins](https://github.com/shipvoicekit/shipvoice#plugins) |
 
-**ShipVoice Pro Core** is closed source. It's the part that turns plugins into a business: the console, agents per client, calls, campaigns, evals, deploys to your own servers.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shipvoicekit/shipvoice/main/docs/assets/overview-dark.png">
+    <img src="https://raw.githubusercontent.com/shipvoicekit/shipvoice/main/docs/assets/overview-light.png" alt="The caller reaches a LiveKit agent over LiveKit or Any SFU. ShipVoice adds registers, memory, knowledge, vector databases and plugins around it." width="100%">
+  </picture>
+</p>
 
-No vendor is built into Core. Every STT, LLM, TTS, memory and knowledge vendor is a plugin you pick, and you can swap one without touching Core.
+[Read the docs](https://docs.shipvoice.dev) · [Find something to build](https://docs.shipvoice.dev/ideas) · [Write a plugin](https://docs.shipvoice.dev/build-your-own-plugin)
 
-It's white-label: your brand on top, not ours.
+## ShipVoice Pro
 
-[Get ShipVoice Pro](https://shipvoice.dev) · [Docs](https://docs.shipvoice.dev)
+Want it all finished? [ShipVoice Pro](https://shipvoice.dev/pro/) is the voice agent platform you host
+yourself, for your own business or for your clients. It adds a console, client logins, campaigns and
+billing, under your brand and on your own accounts. It's paid and closed source, and it's built on the
+free package.
 
-## How it fits together
+Pro pays for the open work. You can also [sponsor it on GitHub](https://github.com/sponsors/mahimairaja).
 
-![The 7 parts of a ShipVoice Pro install](https://raw.githubusercontent.com/shipvoicekit/.github/main/profile/shipvoice-pro-7-parts.png)
+## Say hello
 
-The Control Plane, Console, Voice Worker and ShipVoice AI are the paid, closed part. Postgres, storage and cache are standard infrastructure on your own servers. The open plugins run inside the Voice Worker. You bring your own LiveKit, Cloud or self-hosted.
-
-## Why it's built this way
-
-I'm an independent researcher working on voice agent harnesses and applied voice AI.
-
-Pro sales pay for that research. The research comes back here as open plugins, tools and write-ups.
-
-If you use the open parts and want more of them, you can [sponsor me on GitHub](https://github.com/sponsors/mahimairaja).
-
-Questions: mahimai@shipvoice.dev
+Ask on [Discord](https://discord.gg/wyGxC4mJnp), show me what you built on [X](https://x.com/mahimaica),
+or write to mahimai@shipvoice.dev.
